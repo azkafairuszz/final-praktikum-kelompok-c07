@@ -24,7 +24,7 @@ Dokumentasi lengkap perancangan jaringan, alokasi subnet VLSM, konfigurasi Mikro
 
 ## Topologi GNS3
 
-
+![Topologi GNS3](Topologi FP)
 
 ## 1. Perancangan Subnet VLSM (`192.199.0.0/22`)
 
