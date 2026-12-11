@@ -288,6 +288,12 @@ Setelah seluruh pengujian di GNS3 berjalan sukses, simpan konfigurasi pada masin
 # Jalankan di R1 (ganti R1 dengan R2 dan R3 pada router masing-masing)
 /system backup save name=backup-R1
 /export file=config-R1
+
+/system backup save name=backup-R2
+/export file=config-R2
+
+/system backup save name=backup-R3
+/export file=config-R3
 ```
 
 Unduh file `config-R1.rsc`, `config-R2.rsc`, dan `config-R3.rsc` dari GNS3 ke **Laptop Manajemen**.
