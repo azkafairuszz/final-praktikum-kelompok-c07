@@ -28,8 +28,6 @@ Dokumentasi lengkap perancangan jaringan, alokasi subnet VLSM, konfigurasi Mikro
 
 ## 1. Perancangan Subnet VLSM (`192.199.0.0/22`)
 
-<img width="1138" height="1479" alt="image" src="https://github.com/user-attachments/assets/53875bd2-f4fe-4534-ab42-41467db80e6f" />
-
 Blok IP dasar kelompok adalah **`192.199.0.0/22`** (rentang `192.199.0.0` – `192.199.3.255`). Alokasi diurutkan dari kebutuhan host terbesar ke terkecil, dengan menyisihkan alamat awal pada segmen **Yan** agar IP *static lease* `SRV-Yan` (`192.199.2.130`) berada di luar pool DHCP.
 
 | Segmen | Kebutuhan Host | Prefix | Network Address | Broadcast Address | Pool DHCP | IP Gateway / Interface |
